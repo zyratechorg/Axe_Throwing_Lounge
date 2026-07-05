@@ -171,7 +171,8 @@ a:hover {
 .nav-link.active::after {
   width: calc(100% - 32px);
 }
-.nav-link:hover {
+.nav-link:hover,
+.nav-link.active {
   color: var(--primary-accent) !important;
 }
 
